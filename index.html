@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#000000">
+  <meta name="color-scheme" content="dark">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Cue">
+  <title>AI Chronicles Cue</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png" type="image/png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <video id="awake" playsinline loop src="awake.mp4"></video>
+  <audio id="clip-audio" playsinline></audio>
+  <span id="probe" aria-hidden="true"></span>
+
+  <button type="button" id="gear" aria-label="Settings">Settings</button>
+  <p id="listen" hidden></p>
+
+  <section id="idle" class="screen">
+    <button type="button" id="drop" class="drop">
+      <img src="icons/mic.png" alt="">
+      <span>Drop a question card</span>
+    </button>
+    <p id="preview" hidden></p>
+    <button type="button" id="start" hidden>Start</button>
+    <button type="button" id="save-card" hidden>Save to my cards</button>
+    <button type="button" id="paste-scroll">Paste scroll list</button>
+    <button type="button" id="builtin">Questions</button>
+    <input id="file" type="file" accept="image/png,image/jpeg,.txt,.json,text/plain,application/json,audio/*,video/mp4,.mp3,.m4a,.wav,.mp4" hidden>
+  </section>
+
+  <section id="invite" class="screen" hidden>
+    <div class="card-inner">
+      <p id="invite-text" class="briefing"></p>
+    </div>
+  </section>
+
+  <section id="briefing" class="screen" hidden>
+    <div class="card-inner">
+      <p id="briefing-text" class="briefing"></p>
+    </div>
+  </section>
+
+  <section id="question" class="screen" hidden>
+    <div class="card-inner split">
+      <div class="pane" id="question-pane">
+        <div id="question-fit">
+          <p id="question-text" class="question"></p>
+          <img id="question-image" alt="" hidden>
+        </div>
+        <button type="button" id="replay" hidden>Replay</button>
+        <button type="button" id="next-step" hidden>Next</button>
+      </div>
+      <div id="answer-note" class="answer" hidden>
+        <p class="answer-label">ANSWER: don't say it, let them get there</p>
+        <div id="answer-body"><div id="answer-text"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="crawl" class="screen" hidden>
+    <div id="crawl-view">
+      <div id="crawl-track"></div>
+    </div>
+    <button type="button" id="crawl-next">Next</button>
+  </section>
+
+  <button type="button" id="black" class="screen" hidden aria-label="Back to idle"></button>
+
+  <div id="sheet" hidden>
+    <form id="settings">
+      <h2>Cue</h2>
+      <label>Push topic
+        <input id="topic" name="topic" autocomplete="off" spellcheck="false" required>
+      </label>
+      <p class="hint">A message on this topic starts the cue. Generated once and kept on this phone.</p>
+      <pre id="curl"></pre>
+      <button type="button" id="copy">Copy push command</button>
+      <label>Invite
+        <textarea id="invite-setting" name="invite" rows="2"></textarea>
+      </label>
+      <label>Invite seconds
+        <input id="invite-seconds" name="inviteSeconds" type="number" min="1" max="30" step="0.5">
+      </label>
+      <label>Riddle briefing
+        <textarea id="riddle-setting" name="riddle" rows="5"></textarea>
+      </label>
+      <label>Debate briefing
+        <textarea id="debate-setting" name="debate" rows="5"></textarea>
+      </label>
+      <label>Mission briefing
+        <textarea id="mission-setting" name="mission" rows="5"></textarea>
+      </label>
+      <label>Game briefing
+        <textarea id="game-setting" name="game" rows="5"></textarea>
+      </label>
+      <label>Interview briefing
+        <textarea id="interview-setting" name="interview" rows="5"></textarea>
+      </label>
+      <label>Crawl speed (px/s)
+        <input id="crawl-speed" name="crawlSpeed" type="number" min="5" max="120" step="1">
+      </label>
+      <label>Briefing seconds
+        <input id="briefing-seconds" name="briefingSeconds" type="number" min="1" max="30" step="0.5">
+      </label>
+      <label>Extra seconds after the read
+        <input id="post-read" name="postRead" type="number" min="0" max="60" step="0.5">
+      </label>
+      <div class="sheet-actions">
+        <button type="submit">Save</button>
+        <button type="button" id="sheet-close">Close</button>
+      </div>
+    </form>
+  </div>
+
+  <div id="picker" hidden>
+    <div class="menu">
+      <h2>Questions</h2>
+      <div id="picker-list"></div>
+      <div class="sheet-actions">
+        <button type="button" id="picker-close">Cancel</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="paste-sheet" hidden>
+    <form id="paste-form">
+      <h2>Paste scroll list</h2>
+      <p class="hint">One question per line. Numbers such as 1. or 2) are removed. This plays as a crawl with the interview briefing.</p>
+      <label>Title
+        <input id="paste-title" name="title" autocomplete="off" placeholder="Name this list">
+      </label>
+      <label>Questions
+        <textarea id="paste-lines" rows="10" placeholder="1. Where are you right now?&#10;2) What can you see around you?"></textarea>
+      </label>
+      <div class="sheet-actions">
+        <button type="submit" id="paste-start">Start</button>
+        <button type="button" id="paste-save">Save to my cards</button>
+        <button type="button" id="paste-close">Cancel</button>
+      </div>
+    </form>
+  </div>
+
+  <div id="composer" hidden>
+    <form id="type-form">
+      <label>Question
+        <textarea id="typed" rows="5" placeholder="Paste or type the question. For a crawl, put one question on each line."></textarea>
+      </label>
+      <label class="check"><input id="typed-crawl" type="checkbox"> Crawl, one question per line</label>
+      <label>Briefing
+        <select id="typed-type">
+          <option value="debate">Debate</option>
+          <option value="riddle">Riddle</option>
+          <option value="mission">Mission</option>
+          <option value="game">Game</option>
+          <option value="interview">Interview</option>
+        </select>
+      </label>
+      <div class="sheet-actions">
+        <button type="submit">Load</button>
+        <button type="button" id="save-typed">Save to my cards</button>
+        <button type="button" id="pick">Choose a file</button>
+        <button type="button" id="composer-close">Cancel</button>
+      </div>
+    </form>
+  </div>
+
+  <script src="readtime.js"></script>
+  <script src="parse.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

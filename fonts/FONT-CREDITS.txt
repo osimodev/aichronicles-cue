@@ -1,0 +1,8 @@
+These faces are shipped under the SIL Open Font License 1.1 (see OFL.txt and Poppins-OFL.txt).
+
+Limelight — Copyright (c) 2010 Sorkin Type Co, reserved name Limelight.
+Poiret One — Copyright 2011 The Poiret One Project Authors.
+Cinzel and Cinzel Decorative — Copyright 2012 Natanael Gama, reserved name Cinzel.
+Federo — Copyright (c) 2011 Olexa M. Volochay | Cyreal.org.
+IM Fell English — Copyright 2007 Igino Marini, reserved name IM FELL English.
+Poppins ExtraBold — see Poppins-OFL.txt.

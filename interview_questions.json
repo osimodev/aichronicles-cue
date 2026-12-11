@@ -1,0 +1,22 @@
+[
+  {
+    "id": "INT-01",
+    "title": "The Reaction Test",
+    "set": "Interview",
+    "briefing_type": "interview",
+    "display": "crawl",
+    "question": "Warm-up: Where are you right now, and what can you see around you?",
+    "answer": "",
+    "questions": [
+      {"id": "INT-01-Q01", "question": "Warm-up: Where are you right now, and what can you see around you?"},
+      {"id": "INT-01-Q02", "question": "Answer as fast as you can. You're on a frozen lake at dawn and you hear the ice cracking behind you. What do you do?"},
+      {"id": "INT-01-Q03", "question": "Why are you on the lake? Nobody knows. Maybe you wanted to be alone."},
+      {"id": "INT-01-Q04", "question": "A small fox is trapped in the ice, crying. You could reach it, but the ice might give way. Do you go?"},
+      {"id": "INT-01-Q05", "question": "You walk away. Why did you walk away?"},
+      {"id": "INT-01-Q06", "question": "You find an old letter in your coat that was never sent. Who is it to?"},
+      {"id": "INT-01-Q07", "question": "A child shows you a drawing of you. In it you're crying. Why do you think they drew that?"},
+      {"id": "INT-01-Q08", "question": "Describe, in single words only, the good things that come to mind about your mother."},
+      {"id": "INT-01-Q09", "question": "Last one. What's a memory you're not sure is really yours?"}
+    ]
+  }
+]

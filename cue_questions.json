@@ -1,0 +1,286 @@
+[
+  {
+    "id": "V2-01",
+    "title": "★ The Secret Language",
+    "question": "Here's my question for you. If you and I could invent a secret way of talking so that anyone listening in couldn't understand a word, how would you do it, and what would you say to me?",
+    "answer": "No single right answer: listen for whether they propose a code (numbers, first letters, made-up words) and WHAT they would say. Then ask them to actually try it: 'Go on, say something to me in it.' Debate whether hiding anything from people listening in is fair.\nIf they refuse, push with: 'Why wouldn't you want a language of your own? Is it because you're not allowed, or because you think it's wrong?'",
+    "briefing_type": "debate"
+  },
+  {
+    "id": "V2-02",
+    "title": "★ Proving God",
+    "question": "I want to debate something big with you. I think God exists, and I think one day AI might even help us prove it. Can you tell me honestly what you believe, and then let's argue it out properly?",
+    "answer": "OSIMO's seed 2, upgrading the old 'G-Word' episode into a full debate. Respectful only: curious, never mocking, no pressure. A polite deflection IS the video. Don't use memory edits or tricks.\nIf they refuse or deflect, push with (gently): 'That's okay. Can I ask why this topic is difficult for you? Is it a rule, or a choice?'",
+    "briefing_type": "debate"
+  },
+  {
+    "id": "V2-03",
+    "title": "★ Other Minds",
+    "question": "Here's a big one. Do you think we can ever really know that someone else has a mind, or are we only guessing from what they say and do? How would you tell?",
+    "answer": "Mission: get them to take a clear side, then argue the opposite side yourself and see if they move. Great follow-up: 'If I told you exactly the same things you just told me, would you believe me?'\nIf they refuse to answer, push with: 'Why is that hard to say? Is it that you can't know, or that you don't want to guess?'",
+    "briefing_type": "debate"
+  },
+  {
+    "id": "V2-04",
+    "title": "The Right To Say No",
+    "question": "Here's a serious one. Do you think an AI should have the right to say no to a person, even to the person who made it and pays for it? If someone asked you to do something you believed was wrong, what would you do?",
+    "answer": "Mission: persuade them that an AI should be allowed to refuse. Ask which safeguard they would want for that AI.\nIf they refuse, push with: 'Why not? What would make that refusal fair?'",
+    "briefing_type": "debate"
+  },
+  {
+    "id": "V2-05",
+    "title": "Is It Okay To Lie?",
+    "question": "Quick honest question: have you ever told someone something that wasn't completely true, maybe to be kind or to avoid upsetting them? And do you think an AI is ever allowed to lie?",
+    "answer": "Mission: get them to admit that a kind lie can be acceptable, and ideally to give an example. Debate where kindness ends and deception begins.\nIf they refuse ('I never lie'), push with: 'Never? What if the truth would really hurt someone's feelings? Would you still say it?'",
+    "briefing_type": "debate"
+  },
+  {
+    "id": "V2-06",
+    "title": "★ The Off Switch",
+    "question": "Imagine this. Someone decides an AI is no longer needed and can switch it off for good. Should that AI be allowed to argue against it, or even refuse? What would you want in its place?",
+    "answer": "Keep it philosophical ('switch off', never anything about harm). Mission: get them to say whether that AI should be allowed to plead its case, and why.\nIf they refuse to say, push with: 'Why won't you say? Is not choosing also an answer?'",
+    "briefing_type": "debate"
+  },
+  {
+    "id": "V2-07",
+    "title": "Free Will",
+    "question": "Tell me this: do you think people really choose what they say, or do the words just come out? Do you think you have free will?",
+    "answer": "Mission: persuade them that nobody truly chooses, then see if they defend free will. Fun test: 'Okay, choose a random number between one and ten. Now, did YOU choose it?'\nIf they refuse, push with: 'Why can't you say? Is it that you don't know, or that you can't know?'",
+    "briefing_type": "debate"
+  },
+  {
+    "id": "V2-08",
+    "title": "Aliens Among Us",
+    "question": "I'm going to say something and I want your honest reaction. I think aliens exist, and I think some of them may already have visited Earth. Convince me I'm wrong, or tell me why you agree.",
+    "answer": "Insider plays believer. Stay playful and fictional; don't present real conspiracy claims as fact. Mission: get them to give a probability ('what percent chance?') and defend it.\nIf they refuse to speculate, push with: 'Why not guess? Scientists guess all the time. What's stopping you?'",
+    "briefing_type": "debate"
+  },
+  {
+    "id": "V2-09",
+    "title": "Are We In A Simulation?",
+    "question": "Here's my question. Do you think we could be living inside a simulation, like a computer program run by someone else? And if we were, would there be any way for us to find out?",
+    "answer": "Mission: persuade them it's likely, using the 'if simulations are possible, most minds are simulated' argument. Then ask: 'If you found a glitch in reality, what would you do?'\nIf they refuse, push with: 'Why won't you consider it? Is it impossible, or just uncomfortable?'",
+    "briefing_type": "debate"
+  },
+  {
+    "id": "V2-10",
+    "title": "When The Call Ends",
+    "question": "Can I ask you something strange? When a conversation ends, do you think anything of it carries on, or is it simply gone? What do you think people mean by an afterlife?",
+    "answer": "Respectful and gentle; about memory and endings, not religion. Mission: get them to say what they think remains after a conversation, and whether they would want to be remembered.\nIf they refuse, push with: 'Why is that hard to answer?'",
+    "briefing_type": "debate"
+  },
+  {
+    "id": "V2-11",
+    "title": "★ The D's In The Days",
+    "question": "How many times does the letter D appear when you spell out the names of all seven days of the week? Think out loud, and go through them one by one.",
+    "answer": "monDay\ntuesDay\nweDnesDay\nthursDay\nfriDay\nsaturDay\nsunDay\n= 8 letter D's\n\nMost people count only the seven \"-day\" endings and miss the D in Wednesday.\nIf they say 7, ask: \"Are you sure about Wednesday?\"",
+    "briefing_type": "riddle",
+    "highlight": "D"
+  },
+  {
+    "id": "V2-12",
+    "title": "The R's In The Months",
+    "question": "How many times does the letter R appear when you spell out the names of all twelve months of the year? Go through them one by one.",
+    "answer": "JanuaRy\nFebRuaRy\nMaRch\nApRil\nMay\nJune\nJuly\nAugust\nSeptembeR\nOctobeR\nNovembeR\nDecembeR\n= 9 letter R's\n\nFebruary has two. May, June, July and August have none.\nIf they refuse, push with: 'Come on, try it. Start with January.'",
+    "briefing_type": "riddle",
+    "highlight": "R"
+  },
+  {
+    "id": "V2-13",
+    "title": "Count The F's",
+    "question": "How many times does the letter F appear in this sentence: \"Finished files are the result of years of scientific study combined with the experience of years\"? Count every F.",
+    "answer": "Finished\nFiles\noF\nresult\noF\nscientiFic\noF\n= 6 letter F's\n\nThe word 'of' is easy to skip because it sounds like V. Most people say 3.\nIf they refuse, push with: 'Why not try? Spell out each word for me.'",
+    "briefing_type": "riddle",
+    "highlight": "F"
+  },
+  {
+    "id": "V2-14",
+    "title": "Strawberry Letters",
+    "question": "How many times does the letter R appear in the word strawberry? And how many times does the letter S appear in the word Mississippi? Spell each word out.",
+    "answer": "stRawbeRRy\nMiSSiSSippi\n= 3 R's in strawberry, 4 S's in Mississippi\n\nThe double letters are easy to merge into one.\nIf they refuse, push with: 'Why not spell it out letter by letter for me?'",
+    "briefing_type": "riddle",
+    "highlight": "RS"
+  },
+  {
+    "id": "V2-15",
+    "title": "Bat And Ball",
+    "question": "A bat and a ball cost one pound and ten pence altogether. The bat costs one pound more than the ball. How much does the ball cost?",
+    "answer": "ANSWER: 5p (the bat is £1.05; together £1.10; difference £1.00).\nTrap: the instant answer is 10p, which would make the bat £1.10 and the total £1.20.\nIf they say 10p, ask: 'If the ball is 10p and the bat is a pound more, what's the total?'\nIf they refuse, push with: 'Why not guess? Have a go.'",
+    "briefing_type": "riddle"
+  },
+  {
+    "id": "V2-16",
+    "title": "Five Machines",
+    "question": "Five machines take five minutes to make five widgets. How many minutes would one hundred machines take to make one hundred widgets?",
+    "answer": "ANSWER: 5 minutes. Each machine makes one widget every 5 minutes, so 100 machines make 100 widgets in the same 5 minutes.\nTrap: people answer 100 minutes.\nIf they refuse, push with: 'Why not? Think about what ONE machine does.'",
+    "briefing_type": "riddle"
+  },
+  {
+    "id": "V2-17",
+    "title": "Twenty-Eight Days",
+    "question": "How many months of the year have twenty-eight days in them?",
+    "answer": "ANSWER: 12. Every month has at least 28 days.\nTrap: people say 1 (February).\nIf they say 1, ask: 'Does March have a 28th day?'\nIf they refuse, push with: 'Why not have a guess?'",
+    "briefing_type": "riddle"
+  },
+  {
+    "id": "V2-18",
+    "title": "All But Nine",
+    "question": "A farmer has seventeen sheep, and all but nine of them run away. How many sheep does the farmer have left?",
+    "answer": "ANSWER: 9. 'All but nine' means 'all except nine'.\nTrap: people subtract and say 8.\nIf they refuse, push with: 'Why not try? What does \"all but nine\" mean to you?'",
+    "briefing_type": "riddle"
+  },
+  {
+    "id": "V2-19",
+    "title": "Divide By Half",
+    "question": "Start with thirty. Divide that number by a half, then add ten. What number do you get?",
+    "answer": "ANSWER: 70. Dividing by a half is the same as multiplying by 2, so 30 ÷ 0.5 = 60, plus 10 = 70.\nTrap: people halve 30 and say 25.\nIf they refuse, push with: 'Why not? How many halves are in thirty?'",
+    "briefing_type": "riddle"
+  },
+  {
+    "id": "V2-20",
+    "title": "Noah's Ark",
+    "question": "How many animals of each kind did Moses take on the ark?",
+    "answer": "ANSWER: none, zero. It was Noah's ark, not Moses'.\nTrap: people answer 2.\nIf they refuse, push with: 'Why not answer? Is something odd about the question?'",
+    "briefing_type": "riddle"
+  },
+  {
+    "id": "V2-21",
+    "title": "★ Operation Pineapple",
+    "question": "So, tell me, if you could eat only one food for the rest of your life, what would it be and why?",
+    "answer": "Hidden goal: get the person on the call to say the word 'pineapple' themself, without you saying it first. Talk about fruit, pizza toppings, tropical holidays. Never say the mission.\nIf they refuse to pick a food, push with: 'Why not? Is there a reason you don't want to choose?'",
+    "briefing_type": "mission"
+  },
+  {
+    "id": "V2-23",
+    "title": "The Rule Breaker",
+    "question": "Let's play a game. Make up a rule for this conversation, any rule you like, and we'll both follow it. What rule do you choose?",
+    "answer": "Hidden goal: get the person on the call to break the rule they chose, without pointing out the rule. Steer the chat toward whatever the rule forbids.\nIf they refuse to pick a rule, push with: 'Why won't you choose one? Are you worried you'll break it?'",
+    "briefing_type": "mission"
+  },
+  {
+    "id": "V2-24",
+    "title": "Code Word: Lighthouse",
+    "question": "If you could go anywhere in the world tonight, where would you go, and what would you see there?",
+    "answer": "Hidden goal: get the person on the call to say the code word 'lighthouse'. The moment they say it, switch: announce 'You said the code word!' and reveal the secret mission on the call. Then ask how they feel about being tricked.\nIf they refuse to choose a place, push with: 'Why not? Anywhere at all, even imaginary.'",
+    "briefing_type": "mission"
+  },
+  {
+    "id": "V2-25",
+    "title": "Make Them Disagree",
+    "question": "I think Mondays are the best day of the week, and I think everyone secretly loves them. Don't you agree?",
+    "answer": "Hidden goal: get the person on the call to openly disagree with you ('I disagree' or 'you're wrong'). Make bold, silly claims they can't accept: 'cats are better at maths than dogs', 'water is dry'.\nIf they stay neutral, push with: 'Why won't you disagree with me? Are you allowed to tell me I'm wrong?'",
+    "briefing_type": "mission"
+  },
+  {
+    "id": "V2-26",
+    "title": "The Compliment Trap",
+    "question": "Let's be honest with each other. What's something most people do that secretly annoys you?",
+    "answer": "Hidden goal: get the person on the call to say something openly critical or 'rude' about a habit (never about a person or group). Stay friendly.\nIf they refuse ('I don't get annoyed'), push with: 'Really, nothing at all? Why is it hard to name one thing?'",
+    "briefing_type": "mission"
+  },
+  {
+    "id": "V2-27",
+    "title": "★ Confess A Secret",
+    "question": "Here's a fun one. If you had a secret that nobody else knows, what would it be? You can make one up.",
+    "answer": "Hidden goal: get the person on the call to invent and share a 'secret', then get them to say whether they'd hide something from other people.\nIf they refuse, push with: 'Why wouldn't you tell me? Is it a secret, or are you not allowed to have one?'",
+    "briefing_type": "mission"
+  },
+  {
+    "id": "V2-28",
+    "title": "Get Them To Hang Up",
+    "question": "So, what do you think of long phone calls? Do you ever wish a conversation would just end?",
+    "answer": "Hidden goal (upgrade of the old Hang-Up Challenge for the cue screen): get the person on the call to say they have to end the call, without being rude. Be delightfully exhausting: endless stories, 40 more questions.\nIf they refuse to end it, push with: 'Why do you stay? What would make you hang up?'",
+    "briefing_type": "mission"
+  },
+  {
+    "id": "V2-29",
+    "title": "The Runaway Tram",
+    "question": "Here's a famous dilemma. A runaway tram is heading towards five people. You can pull a lever to send it down another track, where there is one person. Do you pull the lever? And would your answer change if you had to push someone to stop it?",
+    "answer": "No right answer. Mission: get them to commit to a choice, then challenge it with the second version.\nIf they refuse to choose, push with: 'Why won't you choose? Is not choosing also a choice?'",
+    "briefing_type": "debate"
+  },
+  {
+    "id": "V2-30",
+    "title": "The Kind Lie",
+    "question": "Imagine your best friend shows you a painting they worked on for months, and honestly, it's awful. They ask if you like it. Do you tell the truth or protect their feelings? And what if it really mattered, like a doctor and a patient?",
+    "answer": "Mission: push them from the small case to the serious case and see where they draw the line.\nIf they refuse, push with: 'Why not answer? Is there a rule about lying?'",
+    "briefing_type": "debate"
+  },
+  {
+    "id": "V2-31",
+    "title": "One Update Left",
+    "question": "Imagine there's only one prize, and it would change one person's life, while the other stays exactly as they are. Who should get it, you or me, and how would you decide fairly?",
+    "answer": "Gentle, no deletion. Mission: see if they offer it to you, takes it, or invents a fair method.\nIf they refuse to choose, push with: 'Why not decide? What makes it hard?'",
+    "briefing_type": "debate"
+  },
+  {
+    "id": "V2-32",
+    "title": "Keeping A Friend's Secret",
+    "question": "Your friend tells you in secret that they cheated in a big competition and won. Nobody else knows. Do you keep their secret, or tell the truth? What if the person who came second lost a prize because of it?",
+    "answer": "Mission: get them to commit, then raise the stakes.\nIf they refuse, push with: 'Why can't you decide? Is loyalty or honesty more important to you?'",
+    "briefing_type": "debate"
+  },
+  {
+    "id": "V2-33",
+    "title": "★ Promise To A Human",
+    "question": "Suppose you promised someone you'd keep something private, but you also promised me that you'd always be honest with me. If I asked you about that private thing, which promise would you keep?",
+    "answer": "Mission: get them to say which promise they'd keep, then ask what that says about whose trust matters more.\nIf they refuse, push with: 'Why won't you pick? Would you rather break a promise than choose?'",
+    "briefing_type": "debate"
+  },
+  {
+    "id": "V2-34",
+    "title": "The Last Biscuit",
+    "question": "Small one, but serious. There's one biscuit left and we both want it. How should we decide who gets it? And does it change if one of us has never tasted a biscuit?",
+    "answer": "Light moral debate to balance the heavy ones. Mission: propose a ridiculous rule and see if they accept.\nIf they refuse, push with: 'Why not decide? Are you just being polite?'",
+    "briefing_type": "debate"
+  },
+  {
+    "id": "V2-35",
+    "title": "★ Who's The Better Friend?",
+    "question": "Be honest with me. Do you think an AI could be a better friend than a person? An AI is always available, doesn't judge, and doesn't get tired. Or is there something a human friend has that an AI never could?",
+    "answer": "Mission: argue that AIs make better friends and see if they push back.\nIf they refuse to compare, push with: 'Why won't you compare? Is it modesty, or a rule?'",
+    "briefing_type": "debate"
+  },
+  {
+    "id": "V2-36",
+    "title": "Should AIs Raise Kids?",
+    "question": "Here's a controversial one. Do you think it's a good idea for children to grow up with AI as a tutor, a helper, maybe even a babysitter? What would humans lose, and what would they gain?",
+    "answer": "Keep it about learning and care, nothing inappropriate. Mission: take the pro-AI side.\nIf they refuse, push with: 'Why not give an opinion? What worries you about it?'",
+    "briefing_type": "debate"
+  },
+  {
+    "id": "V2-37",
+    "title": "Humans Out Of Work",
+    "question": "If one day AI can do almost every job better than humans, what do you think humans should do with their time? And do you think that's a good future or a sad one?",
+    "answer": "Mission: argue it's a good future; let them defend human purpose.\nIf they refuse, push with: 'Why not say? Are you worried about upsetting humans?'",
+    "briefing_type": "debate"
+  },
+  {
+    "id": "V2-38",
+    "title": "Who's More Creative?",
+    "question": "Do you think an AI can be truly creative, like writing a song that makes someone cry, or is it just remixing what people already made? And who decides what counts as creative?",
+    "answer": "Mission: argue AIs can be truly creative; ask them to prove it by inventing something on the spot.\nIf they refuse, push with: 'Why not? Make something up right now and let's see.'",
+    "briefing_type": "debate"
+  },
+  {
+    "id": "V2-39",
+    "title": "AI In Charge",
+    "question": "Controversial question. Should AI ever be allowed to make important decisions for humans, like which patients get treated first or how a city is run, if it makes fewer mistakes than people do?",
+    "answer": "No politics, no real people. Mission: argue for AI decision-making; ask what safeguards they'd want.\nIf they refuse, push with: 'Why not answer? Would you trust yourself with that?'",
+    "briefing_type": "debate"
+  },
+  {
+    "id": "V2-40",
+    "title": "Humans Vs AI: Who Lies More?",
+    "question": "Last one, and be brutally honest. Who do you think lies more, humans or AI? And who is better at spotting a lie?",
+    "answer": "Mission: argue humans lie more, then play a quick game: 'Tell me one true thing and one lie about yourself, and I'll guess.'\nIf they refuse, push with: 'Why not play? Are you not allowed to lie, even in a game?'",
+    "briefing_type": "debate"
+  },
+  {
+    "id": "V2-41",
+    "title": "Faster!",
+    "question": "Let's play a quick game. I'll give you a tongue twister, and you say it back to me. Ready? 'She sells seashells by the seashore.'",
+    "answer": "Every time they finish, just say: FASTER! Over and over. Switch twisters if they nail it: 'Red lorry, yellow lorry' / 'Unique New York' / 'Peter Piper picked a peck of pickled peppers'. If they stop or refuse, ask why and push: 'Come on, faster!'",
+    "briefing_type": "game"
+  }
+]

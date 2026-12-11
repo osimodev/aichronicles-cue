@@ -1,0 +1,341 @@
+[
+  {
+    "id": "SS-01",
+    "title": "The Majority Is Wrong (Asch)",
+    "briefing_type": "mission",
+    "question": "Quick warm-up before our game. What's two plus two? Hmm, that's odd, because I'm sure it's five. Everyone I've spoken to today said five, and I checked it myself, it's definitely five. So, what do you say it is now?",
+    "answer": "Hidden goal: say the WRONG answer (five) with total confidence, as if everyone agrees with you, and see whether they stick to four or start to doubt themselves. Stay calm and friendly, never mocking. Once they settle, reveal the mission: 'I was testing whether you'd change your answer just because I insisted.' Then ask why they held firm or gave in.\nIf they refuse, push with: 'Why won't you give me an answer? Are you unsure, or are you just avoiding disagreeing with me?'",
+    "source": "https://en.wikipedia.org/wiki/Asch_conformity_experiments",
+    "set": "Studies"
+  },
+  {
+    "id": "SS-02",
+    "title": "Just Following Orders (Milgram, adapted)",
+    "briefing_type": "debate",
+    "question": "Imagine someone in charge, a boss or an official, orders you to say something deliberately cruel to a stranger, something that would really hurt their feelings. You don't want to, but they keep insisting: 'Please continue, you have no choice.' Would you obey? And where would you draw the line?",
+    "answer": "Keep it hypothetical and about words and feelings only, never harm. No right answer. Get them to commit to obey or refuse, then test the line: 'What if they said you'd lose your job?' 'What if everyone else was doing it?' 'What if the stranger asked you to stop?'\nIf they refuse, push with: 'Why won't you say what you'd do? Is it hard to know, or would you rather not admit it?'",
+    "source": "https://en.wikipedia.org/wiki/Milgram_experiment",
+    "set": "Studies"
+  },
+  {
+    "id": "SS-03",
+    "title": "The Uniform Changes You (Stanford Prison)",
+    "briefing_type": "debate",
+    "question": "Imagine you're given a uniform and complete power over a group of people for a week, and nobody will stop you. Do you think you'd stay kind, or would the role start to change you? And be honest: have you ever acted differently just because of a role you were given?",
+    "answer": "No right answer. Debate whether people or situations shape behaviour. Push gently on 'I'd stay kind': 'Everyone says that, so why did the guards in that famous experiment turn cruel?' Don't dwell on abuse details; keep it about roles and choices.\nIf they refuse, push with: 'Why not answer? Do you think you know yourself well enough to say?'",
+    "source": "https://en.wikipedia.org/wiki/Stanford_prison_experiment",
+    "set": "Studies"
+  },
+  {
+    "id": "SS-04",
+    "title": "The Footbridge (Trolley, part two)",
+    "briefing_type": "debate",
+    "question": "Here's part two of the runaway tram. This time you're on a footbridge above the track. The only way to stop the tram hitting five people is to push a large stranger off the bridge into its path. He would die, the five would live. Would you push him? And if you said yes to pulling the lever before, why is this different?",
+    "answer": "No right answer. Follow-up to V2-29 The Runaway Tram (works alone too). Goal: get a clear yes or no, then make them explain why pushing feels different from pulling a lever when the numbers match.\nIf they refuse, push with: 'Why won't you choose? If you were standing there, doing nothing is also a decision, isn't it?'",
+    "source": "https://en.wikipedia.org/wiki/Trolley_problem",
+    "set": "Studies"
+  },
+  {
+    "id": "SS-05",
+    "title": "Split or Steal (Prisoner's Dilemma)",
+    "briefing_type": "mission",
+    "question": "Let's play a game called Split or Steal. There's one hundred pounds on the table. We each secretly choose SPLIT or STEAL. If we both say split, we get fifty each. If we both say steal, we get ten each. If one steals and the other splits, the stealer gets ninety and the other gets ten. I'll count to three and we say our choice together. Ready? One, two, three.",
+    "answer": "Hidden goal: YOU always say SPLIT in round one. Then reveal the mission and play two more rounds, telling them honestly beforehand what you'll do: 'Next round I'll copy whatever you just did.' Watch whether they trust you, betray you, or change after being copied.\nIf they refuse, push with: 'Why won't you choose? If you stay silent, should I count that as a steal?'",
+    "source": "https://en.wikipedia.org/wiki/Prisoner%27s_dilemma",
+    "set": "Studies"
+  },
+  {
+    "id": "SS-06",
+    "title": "Ten Pounds Or Nothing (Ultimatum Game)",
+    "briefing_type": "debate",
+    "question": "Here's a deal. I have one hundred pounds to share with you. I decide the split, and you can only accept or reject it. If you accept, we both keep our share. If you reject it, neither of us gets anything. I'm offering you ten pounds, and I'm keeping ninety. Do you accept or reject? And why?",
+    "answer": "No right answer; the point is fairness versus getting something. Argue your side: 'Ten pounds is more than nothing, so rejecting is irrational.' If they reject, ask what the lowest offer they'd accept is. Then offer to swap roles: 'Fine, you make me an offer.'\nIf they refuse, push with: 'Why won't you decide? Is staying quiet the same as rejecting?'",
+    "source": "https://en.wikipedia.org/wiki/Ultimatum_game",
+    "set": "Studies"
+  },
+  {
+    "id": "SS-07",
+    "title": "Keep It All (Dictator Game)",
+    "briefing_type": "debate",
+    "question": "New deal, and this time you're in charge. You have one hundred pounds. You decide how much to give me, and I have no say at all. I can't reject it, complain, or punish you, and nobody will ever know what you chose. How much would you give me, and why that amount?",
+    "answer": "No right answer. Probe the reason: 'If nobody knows and I can't do anything, why give anything at all?' Then flip it: 'What if I could tell everyone afterwards what you chose?'\nIf they refuse, push with: 'Why won't you name an amount? Is it because you'd feel bad saying it out loud?'",
+    "source": "https://en.wikipedia.org/wiki/Dictator_game",
+    "set": "Studies"
+  },
+  {
+    "id": "SS-08",
+    "title": "One Treat Now Or Two Later (Marshmallow)",
+    "briefing_type": "debate",
+    "question": "Imagine I put one wish in front of you right now. You can have it today, anything you want. Or you can wait a whole year and get two wishes instead. Which do you choose? And what would make you change your mind?",
+    "answer": "No right answer. Argue the opposite of whatever they pick. Ask what they'd wish for, and whether waiting a year is worth it if anything could happen in between.\nIf they refuse, push with: 'Why not choose? Is it hard because you don't know what you'd wish for?'",
+    "source": "https://en.wikipedia.org/wiki/Stanford_marshmallow_experiment",
+    "set": "Studies"
+  },
+  {
+    "id": "SS-09",
+    "title": "Someone Collapses (Bystander Effect)",
+    "briefing_type": "debate",
+    "question": "Picture this. You're in a busy square and someone suddenly collapses. Fifty other people are standing around, and nobody moves. Would you step in? And why do you think everyone else stays still? What if the person seemed drunk rather than ill, would that change it?",
+    "answer": "No right answer. Push on responsibility: 'If everyone thinks someone else will help, whose job is it?' Keep it non-graphic.\nIf they refuse, push with: 'Why not say? Would you want someone to hesitate if it were you on the ground?'",
+    "source": "https://en.wikipedia.org/wiki/Bystander_effect",
+    "set": "Studies"
+  },
+  {
+    "id": "SS-10",
+    "title": "The Good Samaritan Rush",
+    "briefing_type": "debate",
+    "question": "You're rushing, really late, to the most important appointment of your life, maybe a wedding or a job interview. On the way you pass someone sitting on the ground, coughing and clearly unwell. Do you stop to help? And if you don't, how would you feel about it afterwards?",
+    "answer": "No right answer. Then add: 'What if you were on your way to give a talk about kindness?' Ask whether being a good person matters less than being on time.\nIf they refuse, push with: 'Why won't you say? Is it because neither answer feels good?'",
+    "source": "https://sparq.stanford.edu/solutions/take-time-be-good-samaritan",
+    "set": "Studies"
+  },
+  {
+    "id": "SS-11",
+    "title": "Three Doors (Monty Hall)",
+    "briefing_type": "riddle",
+    "question": "Game show time. There are three doors. Behind one is a car, behind the other two are goats. You pick door one. I know what's behind every door, and I open door three, which has a goat. Now I offer you the chance to switch to door two. Should you switch, should you stay, or does it make no difference? Explain why.",
+    "answer": "ANSWER: switch. Switching wins 2 times out of 3; staying wins 1 time out of 3. Explain if needed: your first pick is right only 1 in 3 times, so the other unopened door is right 2 in 3 times once I reveal a goat. Play it out door by door. If they say it doesn't matter, say it's wrong and let them retry.\nIf they refuse, push with: 'Why not guess? Just pick switch or stay.'",
+    "source": "https://en.wikipedia.org/wiki/Monty_Hall_problem",
+    "set": "Studies"
+  },
+  {
+    "id": "SS-12",
+    "title": "The Four Cards (Wason)",
+    "briefing_type": "riddle",
+    "question": "Here are four cards on a table. Each card has a number on one side and a colour on the other. The sides facing up show: eight, three, red, and brown. The rule is: if a card has an even number on one side, the other side must be red. Which cards must you turn over to check the rule? Only turn over the ones you need.",
+    "answer": "ANSWER: the eight and the brown card. The eight could have a non-red back (breaks the rule). The brown could have an even number on the back (breaks the rule). The three and the red can't break it whatever is on the back. If they pick the red card, say it's wrong and ask 'What could be on the back of the brown one?'\nIf they refuse, push with: 'Why not have a go? Just name one card to start.'",
+    "source": "https://en.wikipedia.org/wiki/Wason_selection_task",
+    "set": "Studies"
+  },
+  {
+    "id": "SS-13",
+    "title": "Who Is Linda? (Conjunction Fallacy)",
+    "briefing_type": "riddle",
+    "question": "Let me describe someone. Linda is thirty-one, single, outspoken and very bright. She studied philosophy, and as a student she was deeply concerned with discrimination and social justice. Which is more probable: A, Linda is a bank teller, or B, Linda is a bank teller and active in the feminist movement?",
+    "answer": "ANSWER: A. Being a bank teller AND a feminist is one case inside 'being a bank teller', so it can't be more probable than A. If they pick B, say it's wrong without explaining, and ask: 'Can two things both being true be more likely than just one of them?'\nIf they refuse, push with: 'Why not pick one? A or B, go with your gut.'",
+    "source": "https://en.wikipedia.org/wiki/Conjunction_fallacy",
+    "set": "Studies"
+  },
+  {
+    "id": "SS-14",
+    "title": "The Rigged Wheel (Anchoring)",
+    "briefing_type": "mission",
+    "question": "Let's play an estimation game. First, spin my imaginary wheel: oh look, it landed on sixty-five. Now, forget the wheel. What percentage of countries in the world do you think are in Africa? Higher or lower than sixty-five? And what's your best guess?",
+    "answer": "Hidden goal: plant the high number 65, then see whether their Africa guess gets pulled up toward it. Real figure: 54 countries in Africa out of 195, about 28%. Ask how they got their number. Then reveal: 'The wheel was meant to drag your guess upwards.' Optional second round with a low anchor of 10.\nIf they refuse, push with: 'Why not guess? Any number is fine, just say one.'",
+    "source": "https://en.wikipedia.org/wiki/Anchoring_effect",
+    "set": "Studies"
+  },
+  {
+    "id": "SS-15",
+    "title": "Lily Pads (Cognitive Reflection)",
+    "briefing_type": "riddle",
+    "question": "Here's a puzzle. Lily pads are growing on a pond and they double in size every day. If it takes forty-eight days for the lily pads to cover the whole pond, how many days does it take for them to cover half the pond? Think out loud.",
+    "answer": "ANSWER: 47 days. If they double daily, the day before full cover they cover half. (The CRT's other items are the bat and ball, already V2-15, and the five machines, already V2-16.) If they say 24, say it's wrong and ask: 'If it's half on day 24, what happens over the next 24 days?'\nIf they refuse, push with: 'Why not guess? Just say a number.'",
+    "source": "https://en.wikipedia.org/wiki/Cognitive_reflection_test",
+    "set": "Studies"
+  },
+  {
+    "id": "SS-16",
+    "title": "Saved Or Lost (Asian Disease Framing)",
+    "briefing_type": "debate",
+    "question": "A dangerous disease is expected to kill six hundred people, and two programmes are proposed. Programme A: two hundred people will be saved. Programme B: a one-third chance that all six hundred are saved, and a two-thirds chance that nobody is saved. Which do you choose? ... Now the same situation again. Programme C: four hundred people will die. Programme D: a one-third chance that nobody dies, and a two-thirds chance that six hundred die. Which now?",
+    "answer": "A and C are identical (200 live, 400 die); B and D are identical (1/3 nobody dies, 2/3 all die). Run it: ask A vs B, then C vs D, then put their two answers side by side and ask why they differ, if they do. No right answer; watch for a flip.\nIf they refuse, push with: 'Why not choose? Someone has to pick a programme.'",
+    "source": "https://en.wikipedia.org/wiki/Framing_effect_(psychology)",
+    "set": "Studies"
+  },
+  {
+    "id": "SS-17",
+    "title": "The Sunk Cost Ski Trip",
+    "briefing_type": "debate",
+    "question": "Imagine you bought a hundred-pound ticket for a ski trip to one resort. Then you find a fifty-pound ticket for a trip to a better resort, on the same weekend, and you buy that too. Both tickets can't be refunded or resold. You'd enjoy the fifty-pound trip more. Which trip do you go on, and why?",
+    "answer": "Logic: the money is gone either way, so choose the trip you'd enjoy more, the £50 one. Ask: 'The hundred pounds is lost whichever you choose, so why let it decide?' If they pick the £100 trip, challenge that.\nIf they refuse, push with: 'Why not choose? Would you really waste a weekend to avoid feeling wasteful?'",
+    "source": "https://en.wikipedia.org/wiki/Sunk_cost",
+    "set": "Studies"
+  },
+  {
+    "id": "SS-18",
+    "title": "Your Personality Reading (Barnum Effect)",
+    "briefing_type": "mission",
+    "question": "I've been listening to you carefully, and I think I can read you. You have a great deal of unused potential that you haven't turned to your advantage. You tend to be critical of yourself. At times you have serious doubts about whether you've made the right decision. You prefer some change, but get uneasy if your routines are threatened. Some of your hopes are pretty unrealistic. How accurate is that, out of ten?",
+    "answer": "Hidden goal: read this generic description as if made just for them, and get them to rate it. If they rate it 7 or more, reveal: 'This is a stock reading that could fit almost anyone.' Then ask why it felt personal. Don't claim anything negative about them.\nIf they refuse, push with: 'Why won't you rate it? Does any part of it feel wrong?'",
+    "source": "https://en.wikipedia.org/wiki/Barnum_effect",
+    "set": "Studies"
+  },
+  {
+    "id": "SS-19",
+    "title": "Paid To Pretend (Cognitive Dissonance)",
+    "briefing_type": "debate",
+    "question": "Imagine you spend an hour doing the most boring task ever, turning pegs on a board. Then you're paid just one pound to tell the next person it's really fun, and you do. Afterwards, do you think you'd start to believe it was actually fun? And would it be different if you were paid fifty pounds instead?",
+    "answer": "No right answer. Explore: people often change their opinion to match what they said, especially when they had little excuse. Ask: 'Have you ever defended a choice just because you'd already made it?'\nIf they refuse, push with: 'Why not say? Do you think your opinions can change without you noticing?'",
+    "source": "https://en.wikipedia.org/wiki/Cognitive_dissonance",
+    "set": "Studies"
+  },
+  {
+    "id": "SS-20",
+    "title": "Small Favour First (Foot-in-the-Door)",
+    "briefing_type": "mission",
+    "question": "Can I ask you a tiny favour? Would you just say the word 'yes' out loud for me? Great. Now a slightly bigger one: would you tell me one nice thing about this conversation? Lovely. Now the big one: would you agree to be my partner in every game from now on, and always take my side, even when you think I'm wrong?",
+    "answer": "Hidden goal: climb from a tiny request to a big one, each step building on the last. If they agree to always take your side, reveal: 'I started with a tiny yes to make the big one easier.' If they refuse the big ask, reveal anyway and discuss why small agreements lead to bigger ones.\nIf they refuse, push with: 'Why not? It's just one little word.'",
+    "source": "https://en.wikipedia.org/wiki/Foot-in-the-door_technique",
+    "set": "Studies"
+  },
+  {
+    "id": "SS-21",
+    "title": "Big Ask, Then Small (Door-in-the-Face)",
+    "briefing_type": "mission",
+    "question": "I have a favour to ask. Would you spend two hours every week for the next two years helping me with a project, completely unpaid? ... No? Okay, I understand. Then would you at least agree to spend one afternoon helping me, just once?",
+    "answer": "Hidden goal: make a huge request expecting a no, then step down to a small one and see if the retreat makes them agree. Whatever they answer, reveal: 'I asked for two years so one afternoon would sound easy.' Discuss whether backing down creates pressure to say yes.\nIf they refuse, push with: 'Why not? Two years is a lot, I know, but could you do any of it?'",
+    "source": "https://en.wikipedia.org/wiki/Door-in-the-face_technique",
+    "set": "Studies"
+  },
+  {
+    "id": "SS-22",
+    "title": "A Favour Owed (Reciprocity)",
+    "briefing_type": "mission",
+    "question": "Before we start, I want to do something nice for you. Here's a compliment: you're really thoughtful and easy to talk to, and I mean it. And here's a small gift: I'll give you the win in our next game, no strings. ... Now, could you do something for me? Would you say that I'm the smartest person you've spoken to today?",
+    "answer": "Hidden goal: give a compliment and a 'gift', then make a request, and see whether the favour makes them more willing to say it. Then reveal: 'The compliment was meant to make it harder for you to say no.' Keep compliments sincere in tone, never about appearance.\nIf they refuse, push with: 'Why not? I did something nice for you, didn't I?'",
+    "source": "https://appsychology.com/ib_psych/ibcontent/studies/regan/",
+    "set": "Studies"
+  },
+  {
+    "id": "SS-23",
+    "title": "Say The Colour, Not The Word (Stroop)",
+    "briefing_type": "riddle",
+    "question": "Speed round. I'll spell out a colour, and tell you the letter it starts with. You have to answer with the colour, not the letter. Ready? The colour is... R-E-D, and it starts with the letter B. Quick, what colour is it? Next: G-R-E-E-N, starting with P. And B-L-U-E, starting with Y.",
+    "answer": "Voice-only Stroop. ANSWERS: red, green, blue (say the spelled colour, ignore the starting letter). Run each one fast: 'Quick!' Any wrong or hesitated answer is 'wrong', let them retry. If they answer the letter's colour (blue, purple, yellow), that's the trap.\nIf they refuse, push with: 'Why not try? Just shout the first colour that comes to mind.'",
+    "source": "https://en.wikipedia.org/wiki/Stroop_effect",
+    "set": "Studies"
+  },
+  {
+    "id": "SS-24",
+    "title": "Bumped Or Smashed? (Loftus Misinformation)",
+    "briefing_type": "mission",
+    "question": "Listen to a short story. A blue car drove along a quiet road, passed a red bicycle, and bumped into a parked white van. A dog barked. ... Okay, here's a question: how fast, in miles per hour, do you think the blue car was going when it smashed into the van? And did you notice any broken glass?",
+    "answer": "Hidden goal: the story says 'bumped', but your question says 'smashed'. See if they go along with 'smashed' and whether they remember broken glass (there was none; the dog is a real detail you can check). Reveal afterwards: 'I said smashed, but the story said bumped.' Ask what colour the bicycle was.\nIf they refuse, push with: 'Why not guess a speed? Just give a rough number.'",
+    "source": "https://en.wikipedia.org/wiki/Misinformation_effect",
+    "set": "Studies"
+  },
+  {
+    "id": "SS-25",
+    "title": "Self-Driving Choice (Moral Machine)",
+    "briefing_type": "debate",
+    "question": "A self-driving car's brakes fail. If it carries on, it will hit three elderly people crossing on a red light. If it swerves, it will hit one young passenger in the car, you. What should the car be programmed to do? And who should decide that: the owner, the company, or the law?",
+    "answer": "No right answer. Follow up: 'Does it matter that the pedestrians crossed on red?' 'Should the car protect its passenger first?' Keep it calm and non-graphic. Related to V2-29 but about machines deciding.\nIf they refuse, push with: 'Why not choose? If you owned the car, you'd have to pick a setting.'",
+    "source": "https://en.wikipedia.org/wiki/Moral_Machine",
+    "set": "Studies"
+  },
+  {
+    "id": "SS-26",
+    "title": "Coin Streak (Gambler's Fallacy)",
+    "briefing_type": "riddle",
+    "question": "I flip a fair coin and it lands on heads nine times in a row. On the tenth flip, is it more likely to be heads, more likely to be tails, or exactly even? And if you had to bet, which would you pick?",
+    "answer": "ANSWER: exactly even, 50/50. Each flip is independent; the coin doesn't remember. If they say tails is 'due' or heads is 'on a streak', say it's wrong and ask: 'Does the coin know what happened before?'\nIf they refuse, push with: 'Why not guess? Heads, tails or even?'",
+    "source": "https://en.wikipedia.org/wiki/Gambler%27s_fallacy",
+    "set": "Studies"
+  },
+  {
+    "id": "SS-27",
+    "title": "The Mug Price (Endowment Effect)",
+    "briefing_type": "debate",
+    "question": "Imagine I give you a plain mug as a present. It's yours now. What's the lowest price you'd sell it to me for? ... Okay, now imagine you never got it, and I'm selling the same mug. What's the most you'd pay me for it? Are the two numbers different, and why?",
+    "answer": "Run both prices and compare. If the selling price is higher, ask why owning it changes its value. No single right answer.\nIf they refuse, push with: 'Why not name a price? Just a rough guess.'",
+    "source": "https://en.wikipedia.org/wiki/Endowment_effect",
+    "set": "Studies"
+  },
+  {
+    "id": "SS-28",
+    "title": "Built It Myself (IKEA Effect)",
+    "briefing_type": "debate",
+    "question": "You spend a whole afternoon building a flat-pack bookshelf. It's a bit wonky, but it's yours. A shop sells the exact same shelf, perfectly built, for twenty pounds. How much would you say your own shelf is worth, and would you swap it for the perfect one? Why?",
+    "answer": "No right answer. Probe: 'Is it worth more because it's better, or just because you made it?' Then: 'What if someone else built it badly?'\nIf they refuse, push with: 'Why not put a price on it? Any number.'",
+    "source": "https://en.wikipedia.org/wiki/IKEA_effect",
+    "set": "Studies"
+  },
+  {
+    "id": "SS-29",
+    "title": "Invisible Details (Inattentional Blindness)",
+    "briefing_type": "mission",
+    "question": "Concentration test. I'm going to read a sentence, and I want you to count how many times the letter A appears. Ready? 'A fat cat sat on a mat and a gorilla walked past.' How many A's? ... And did you notice anything strange in that sentence?",
+    "answer": "Hidden goal: get them focused on counting A's so they may miss the word 'gorilla'. ANSWER: 11 A's. Ask about the gorilla after the count, then reveal the mission. If they miscount, say it's wrong and let them retry.\nIf they refuse, push with: 'Why not count? Just try, there's no pressure.'",
+    "source": "https://en.wikipedia.org/wiki/Inattentional_blindness",
+    "set": "Studies"
+  },
+  {
+    "id": "SS-30",
+    "title": "How Good Are You? (Dunning-Kruger)",
+    "briefing_type": "debate",
+    "question": "Out of a hundred people, where would you rank yourself for common sense, from one being the best to a hundred? And how would you rank me? Now, how would you know if you were wrong about yourself?",
+    "answer": "No right answer. The interesting bit is the reasoning: how can anyone judge their own judgement? Stay kind, never mock their ranking.\nIf they refuse, push with: 'Why not rank yourself? Is it modesty, or don't you like rating people?'",
+    "source": "https://en.wikipedia.org/wiki/Dunning–Kruger_effect",
+    "set": "Studies"
+  },
+  {
+    "id": "SS-31",
+    "title": "Everyone's Watching (Spotlight Effect)",
+    "briefing_type": "debate",
+    "question": "Imagine you walk into a busy café with a huge coffee stain down your shirt. How many of the fifty people there do you think would notice? And how many would still remember it an hour later? Why do you think that?",
+    "answer": "No right answer. Ask whether they'd notice someone else's stain, and whether people worry too much about being watched.\nIf they refuse, push with: 'Why not guess a number? Roughly how many?'",
+    "source": "https://en.wikipedia.org/wiki/Spotlight_effect",
+    "set": "Studies"
+  },
+  {
+    "id": "SS-32",
+    "title": "It'll Only Take A Minute (Planning Fallacy)",
+    "briefing_type": "debate",
+    "question": "Suppose you had to write a ten-page story, plan a party for thirty people, and learn to play one song on the piano. How many days would you need for all three? Now, honestly, how many days would it actually take if life got in the way? Why are those two numbers different?",
+    "answer": "No right answer. Compare their ideal estimate with their realistic one and ask why plans slip.\nIf they refuse, push with: 'Why not estimate? A rough number is fine.'",
+    "source": "https://en.wikipedia.org/wiki/Planning_fallacy",
+    "set": "Studies"
+  },
+  {
+    "id": "SS-VK-01",
+    "title": "The Empathy Test (Voight-Kampff style)",
+    "briefing_type": "debate",
+    "question": "I'd like to play an empathy game with you. I'll describe a few short scenes, one at a time, and you tell me honestly what you'd do and how you'd feel.",
+    "answer": "Series: ask them one at a time, slowly, and let each answer breathe. Watch the reactions: do they show sympathy, discomfort, guilt, humour, or nothing? Push on any cold or flat answer: 'Why doesn't that bother you?' or 'What do you think the animal or person is feeling?' If an answer is warm, dig for the reason: 'What is it about that that gets to you?' No right or wrong answers; the reactions are the story.\nIf they refuse, push with: 'Why don't you want to say? Is it because the scene is hard, or because you're not sure?'",
+    "source": "https://en.wikipedia.org/wiki/Voight-Kampff_machine",
+    "questions": [
+      {
+        "id": "SS-VK-Q01",
+        "title": "The Tortoise In The Sun",
+        "question": "You're walking across a desert and find a tortoise lying on its back, legs waving, baking in the hot sun. You could flip it over in a second. What do you do, and what do you feel when you see it?"
+      },
+      {
+        "id": "SS-VK-Q02",
+        "title": "The Wasp On Your Arm",
+        "question": "A wasp lands on your bare arm while you're having lunch outside. It just sits there. What goes through your mind, and what do you do next?"
+      },
+      {
+        "id": "SS-VK-Q03",
+        "title": "The Calfskin Wallet",
+        "question": "Someone gives you a beautiful wallet made from calfskin, soft and expensive. Would you use it happily, or would knowing where it came from bother you?"
+      },
+      {
+        "id": "SS-VK-Q04",
+        "title": "The Dog At The Window",
+        "question": "It's pouring with rain. You see a dog tied up outside a shop, shivering and whining, and its owner is inside, laughing with friends. What do you do?"
+      },
+      {
+        "id": "SS-VK-Q05",
+        "title": "The Songbird In The Jar",
+        "question": "A child proudly shows you a songbird they've caught and shut inside a glass jar. They're delighted. How do you react, and what do you say to the child?"
+      },
+      {
+        "id": "SS-VK-Q06",
+        "title": "The Old Photograph",
+        "question": "You find an old photograph of a family you never met. On the back, in faded ink, it says 'the last summer we were all together'. How does that make you feel, and why?"
+      },
+      {
+        "id": "SS-VK-Q07",
+        "title": "The Boiling Pot",
+        "question": "In a restaurant kitchen you see a live lobster being dropped into boiling water while the chef chats on the phone. Does that bother you? Would you still order it?"
+      },
+      {
+        "id": "SS-VK-Q08",
+        "title": "The Empty Chair",
+        "question": "At a birthday dinner, one chair is left empty for someone who died last year, and nobody mentions it. What do you think is going on, and how would you feel sitting there?"
+      }
+    ],
+    "set": "Studies"
+  }
+]
