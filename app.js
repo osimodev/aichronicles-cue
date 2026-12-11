@@ -179,6 +179,7 @@
   function setChrome(on) {
     gear.hidden = !on;
     listen.hidden = !on;
+    document.body.classList.toggle("on-idle", on && !idle.hidden);
   }
 
   function showIdle() {
@@ -957,9 +958,32 @@
     takeFile(file, false);
   });
 
+  function goFullscreen() {
+    try {
+      var root = document.documentElement;
+      if (document.fullscreenElement || !root.requestFullscreen) return;
+      var p = root.requestFullscreen({ navigationUI: "hide" });
+      if (p && p.catch) p.catch(function () {});
+    } catch (e) {}
+  }
+
   start.addEventListener("click", function () {
+    goFullscreen();
     unlockAudio();
     begin();
+  });
+  document.addEventListener("pointerdown", goFullscreen, { once: true, capture: true });
+  document.getElementById("fullscreen").addEventListener("click", function (ev) {
+    ev.stopPropagation();
+    if (document.fullscreenElement) {
+      try { var q = document.exitFullscreen(); if (q && q.catch) q.catch(function () {}); } catch (e) {}
+      return;
+    }
+    goFullscreen();
+  });
+  document.addEventListener("fullscreenchange", function () {
+    var b = document.getElementById("fullscreen");
+    b.textContent = document.fullscreenElement ? "Exit full screen" : "Full screen";
   });
   invite.addEventListener("pointerdown", unlockAudio);
   briefing.addEventListener("pointerdown", unlockAudio);
@@ -1113,8 +1137,8 @@
       }
     });
   } else if (shot === "idle") {
-    setChrome(true);
     show(idle);
+    setChrome(true);
     show(drop);
   } else {
     ensureBriefing();
@@ -1126,5 +1150,23 @@
       localStorage.setItem(KEYS.seen, "1");
       openSheet();
     }
+  }
+})();
+
+/* Full screen support */
+(function () {
+  function goFull() {
+    try {
+      var el = document.documentElement;
+      if (document.fullscreenElement) return;
+      var p = el.requestFullscreen ? el.requestFullscreen({ navigationUI: "hide" }) : (el.webkitRequestFullscreen && el.webkitRequestFullscreen());
+      if (p && p.catch) p.catch(function () {});
+    } catch (e) {}
+  }
+  document.addEventListener("pointerdown", function once() { goFull(); document.removeEventListener("pointerdown", once, true); }, true);
+  var b = document.getElementById("fsbtn");
+  if (b) {
+    b.addEventListener("click", function (e) { e.stopPropagation(); goFull(); });
+    document.addEventListener("fullscreenchange", function () { b.style.display = document.fullscreenElement ? "none" : ""; });
   }
 })();

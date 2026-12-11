@@ -1,5 +1,5 @@
 /* Offline shell for the cue screen. ntfy.sh is left on the network. */
-var CACHE = "cue-v12";
+var CACHE = "cue-v14";
 var ASSETS = [
   "./",
   "./index.html",

@@ -74,6 +74,26 @@ body {
   display: none !important;
 }
 
+#fullscreen {
+  position: fixed;
+  z-index: 5;
+  top: max(10px, env(safe-area-inset-top));
+  left: max(10px, env(safe-area-inset-left));
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 8px;
+  background: transparent;
+  color: rgba(255, 255, 255, 0.7);
+  font: 600 13px "Segoe UI", Helvetica, Arial, sans-serif;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  padding: 8px 12px;
+}
+
+body:not(.on-idle) #fullscreen,
+#fullscreen[hidden] {
+  display: none !important;
+}
+
 #gear {
   position: fixed;
   z-index: 5;
