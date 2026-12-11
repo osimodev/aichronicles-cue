@@ -1153,20 +1153,3 @@
   }
 })();
 
-/* Full screen support */
-(function () {
-  function goFull() {
-    try {
-      var el = document.documentElement;
-      if (document.fullscreenElement) return;
-      var p = el.requestFullscreen ? el.requestFullscreen({ navigationUI: "hide" }) : (el.webkitRequestFullscreen && el.webkitRequestFullscreen());
-      if (p && p.catch) p.catch(function () {});
-    } catch (e) {}
-  }
-  document.addEventListener("pointerdown", function once() { goFull(); document.removeEventListener("pointerdown", once, true); }, true);
-  var b = document.getElementById("fsbtn");
-  if (b) {
-    b.addEventListener("click", function (e) { e.stopPropagation(); goFull(); });
-    document.addEventListener("fullscreenchange", function () { b.style.display = document.fullscreenElement ? "none" : ""; });
-  }
-})();
