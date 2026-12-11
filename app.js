@@ -577,6 +577,9 @@
     var brief = loaded.briefing || cfg.briefings[type];
     var inviteS = cfg.inviteSeconds;
     var briefS = cfg.briefingSeconds;
+    /* Briefing stays up for its reading time (0.45s/word) plus 5s, never less than the Settings value. */
+    var briefWords = String(brief || "").trim().split(/\s+/).filter(Boolean).length;
+    briefS = Math.max(briefS, Math.round(briefWords * 0.45 + 5));
     clearTimers();
     showInvite(cfg.invite);
     later(function () { showBriefing(brief); }, inviteS * 1000);
